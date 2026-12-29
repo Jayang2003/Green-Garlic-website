@@ -1,0 +1,354 @@
+[
+  {
+    "number": 1,
+    "category": "Bhaji Pav",
+    "name": "Cheese Bhaji Pav",
+    "price": 300,
+    "image": "/dish_images/01-960.webp",
+    "available": true
+  },
+  {
+    "number": 2,
+    "category": "Bhaji Pav",
+    "name": "Bhaji Pav",
+    "price": 280,
+    "image": "/dish_images/02-960.webp",
+    "available": true
+  },
+  {
+    "number": 3,
+    "category": "Bhaji Pav",
+    "name": "Swaminarayan Bhaji Pav",
+    "price": 280,
+    "image": "/dish_images/03-960.webp",
+    "available": true
+  },
+  {
+    "number": 4,
+    "category": "Bhaji Pav",
+    "name": "Jain Bhaji",
+    "price": 280,
+    "image": "/dish_images/04-960.webp",
+    "available": true
+  },
+  {
+    "number": 5,
+    "category": "Pulav",
+    "name": "Jain Pulav",
+    "price": 280,
+    "image": "/dish_images/05-960.webp",
+    "available": true
+  },
+  {
+    "number": 6,
+    "category": "Pulav",
+    "name": "Cheese Pulav",
+    "price": 290,
+    "image": "/dish_images/06-960.webp",
+    "available": true
+  },
+  {
+    "number": 7,
+    "category": "Pulav",
+    "name": "Tawa Pulav",
+    "price": 280,
+    "image": "/dish_images/07-960.webp",
+    "available": true
+  },
+  {
+    "number": 8,
+    "category": "Masala Dosa",
+    "name": "Masala Dosa",
+    "price": 230,
+    "image": "/dish_images/08-960.webp",
+    "available": true
+  },
+  {
+    "number": 9,
+    "category": "Masala Dosa",
+    "name": "Onion Masala Dosa",
+    "price": 230,
+    "image": "/dish_images/09-960.webp",
+    "available": true
+  },
+  {
+    "number": 10,
+    "category": "Masala Dosa",
+    "name": "Rava Masala Dosa",
+    "price": 260,
+    "image": null,
+    "available": true
+  },
+  {
+    "number": 11,
+    "category": "Masala Dosa",
+    "name": "Mysore Masala Dosa",
+    "price": 260,
+    "image": "/dish_images/11-960.webp",
+    "available": true
+  },
+  {
+    "number": 12,
+    "category": "Masala Dosa",
+    "name": "Gwalior Masala Dosa",
+    "price": 330,
+    "image": null,
+    "available": true
+  },
+  {
+    "number": 13,
+    "category": "Masala Dosa",
+    "name": "Schezwan Masala Dosa",
+    "price": 260,
+    "image": "/dish_images/13-960.webp",
+    "available": true
+  },
+  {
+    "number": 14,
+    "category": "Paper Dosa",
+    "name": "Chocolate Paper Dosa",
+    "price": 230,
+    "image": "/dish_images/14-960.webp",
+    "available": true
+  },
+  {
+    "number": 15,
+    "category": "Paper Dosa",
+    "name": "Cheese Paper Dosa",
+    "price": 260,
+    "image": "/dish_images/15-960.webp",
+    "available": true
+  },
+  {
+    "number": 16,
+    "category": "Paper Dosa",
+    "name": "Rava Paper Dosa",
+    "price": 200,
+    "image": "/dish_images/16-960.webp",
+    "available": true
+  },
+  {
+    "number": 17,
+    "category": "Paper Dosa",
+    "name": "Paper Plain Dosa",
+    "price": 180,
+    "image": "/dish_images/17-960.webp",
+    "available": true
+  },
+  {
+    "number": 18,
+    "category": "Paper Dosa",
+    "name": "Powder Paper Dosa",
+    "price": 200,
+    "image": "/dish_images/18-960.webp",
+    "available": true
+  },
+  {
+    "number": 19,
+    "category": "Special Bhaji Pav",
+    "name": "Lasaniya Gotala Bhaji (Green)",
+    "price": 329,
+    "image": "/dish_images/19-960.webp",
+    "available": true
+  },
+  {
+    "number": 20,
+    "category": "Special Bhaji Pav",
+    "name": "Sp. Tadka Matka Bhaji",
+    "price": 329,
+    "image": "/dish_images/20-960.webp",
+    "available": true
+  },
+  {
+    "number": 21,
+    "category": "Special Bhaji Pav",
+    "name": "Lasaniya Gotala Bhaji (Red)",
+    "price": 329,
+    "image": "/dish_images/21-960.webp",
+    "available": true
+  },
+  {
+    "number": 22,
+    "category": "Special Bhaji Pav",
+    "name": "Green Garlic Special Bhaji",
+    "price": 329,
+    "image": "/dish_images/22-960.webp",
+    "available": true
+  },
+  {
+    "number": 23,
+    "category": "Special Bhaji Pav",
+    "name": "Masala Pav Bhajivala",
+    "price": 280,
+    "image": "/dish_images/23-960.webp",
+    "available": true
+  },
+  {
+    "number": 24,
+    "category": "Special Pulav",
+    "name": "Sp. G. G. Matka Pulav",
+    "price": 330,
+    "image": "/dish_images/24-960.webp",
+    "available": true
+  },
+  {
+    "number": 25,
+    "category": "Special Pulav",
+    "name": "Masala Pulav",
+    "price": 280,
+    "image": "/dish_images/25-960.webp",
+    "available": true
+  },
+  {
+    "number": 26,
+    "category": "Special Pulav",
+    "name": "Cheese Masala Bhaji Pulav",
+    "price": 330,
+    "image": "/dish_images/26-960.webp",
+    "available": true
+  },
+  {
+    "number": 27,
+    "category": "Special Pulav",
+    "name": "Hyderabadi Pulav With Surti Tadka",
+    "price": 330,
+    "image": "/dish_images/27-960.webp",
+    "available": true
+  },
+  {
+    "number": 28,
+    "category": "Extra",
+    "name": "Extra Pav",
+    "price": 70,
+    "image": "/dish_images/28-960.webp",
+    "available": true
+  },
+  {
+    "number": 29,
+    "category": "Extra",
+    "name": "Chaas",
+    "price": 80,
+    "image": "/dish_images/29-960.webp",
+    "available": true
+  },
+  {
+    "number": 30,
+    "category": "Surti Fancy Dosa",
+    "name": "Tandoori Paneer Dosa",
+    "price": 400,
+    "image": "/dish_images/30-960.webp",
+    "available": true
+  },
+  {
+    "number": 31,
+    "category": "Surti Fancy Dosa",
+    "name": "Sp. Cheese Frankie Roll",
+    "price": 380,
+    "image": null,
+    "available": true
+  },
+  {
+    "number": 32,
+    "category": "Surti Fancy Dosa",
+    "name": "SP. G.G. Matka Dosa",
+    "price": 400,
+    "image": "/dish_images/32-960.webp",
+    "available": true
+  },
+  {
+    "number": 33,
+    "category": "Surti Fancy Dosa",
+    "name": "Cheese Corn Dosa",
+    "price": 330,
+    "image": "/dish_images/33-960.webp",
+    "available": true
+  },
+  {
+    "number": 34,
+    "category": "Surti Fancy Dosa",
+    "name": "Palak Paneer Dosa",
+    "price": 380,
+    "image": null,
+    "available": true
+  },
+  {
+    "number": 35,
+    "category": "Surti Fancy Dosa",
+    "name": "Gotala Dosa",
+    "price": 380,
+    "image": "/dish_images/35-960.webp",
+    "available": true
+  },
+  {
+    "number": 36,
+    "category": "Surti Fancy Dosa",
+    "name": "Cheese Palak Paneer Dosa",
+    "price": 390,
+    "image": "/dish_images/36-960.webp",
+    "available": true
+  },
+  {
+    "number": 37,
+    "category": "Surti Fancy Dosa",
+    "name": "Sp. Jini Roll",
+    "price": 360,
+    "image": "/dish_images/37-960.webp",
+    "available": true
+  },
+  {
+    "number": 38,
+    "category": "Surti Fancy Dosa",
+    "name": "Open Cheese Dosa",
+    "price": 390,
+    "image": "/dish_images/38-960.webp",
+    "available": true
+  },
+  {
+    "number": 39,
+    "category": "Surti Fancy Dosa",
+    "name": "Italian Pizza Dosa",
+    "price": 380,
+    "image": "/dish_images/39-960.webp",
+    "available": true
+  },
+  {
+    "number": 40,
+    "category": "Surti Fancy Dosa",
+    "name": "Spring Roll Dosa",
+    "price": 360,
+    "image": "/dish_images/40-960.webp",
+    "available": true
+  },
+  {
+    "number": 41,
+    "category": "Sada Dosa",
+    "name": "Gwalior Sada Dosa",
+    "price": 280,
+    "image": "/dish_images/41-960.webp",
+    "available": true
+  },
+  {
+    "number": 42,
+    "category": "Sada Dosa",
+    "name": "Schezwan Sada Dosa",
+    "price": 200,
+    "image": "/dish_images/42-960.webp",
+    "available": true
+  },
+  {
+    "number": 43,
+    "category": "Sada Dosa",
+    "name": "Mysore Sada Dosa",
+    "price": 200,
+    "image": "/dish_images/43-960.webp",
+    "available": true
+  },
+  {
+    "number": 44,
+    "category": "Sada Dosa",
+    "name": "Sada Dosa",
+    "price": 180,
+    "image": "/dish_images/44-960.webp",
+    "available": true
+  }
+]
